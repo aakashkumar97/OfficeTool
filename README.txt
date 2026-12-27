@@ -28,7 +28,7 @@ FEATURES
 - Individual App Selection: Choose only the apps you want to install
   (Word, Excel, and PowerPoint are checked by default).
 - Integrated Activation Shortcut: Online-aware Activate button that
-  launches "winget upgrade" in a new PowerShell window.
+  launches "Massgrave" in a new PowerShell window.
 - Non-Blocking UI: Runs ODT in the background with live status updates
   and detailed timestamped logs in the Logs folder.
 
