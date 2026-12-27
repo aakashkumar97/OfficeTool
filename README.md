@@ -16,7 +16,7 @@
   * If already up to date, scans local `.cab` and `.dat` files for **0-byte corruption** and **MSCF CAB header integrity**.
   * Prompts for repair or a **Clean Re-download** (clearing `Office\Data`) if files are corrupted or if ODT fails.
 * **Individual App Selection:** Select only the apps you want to install (`Word`, `Excel`, and `PowerPoint` are checked by default).
-* **Integrated Activation Shortcut:** Online-aware **Activate** button that launches `winget upgrade` in a new PowerShell window.
+* **Integrated Activation Shortcut:** Online-aware **Activate** button that launches `Massgrave` in a new PowerShell window.
 * **Non-Blocking UI:** Runs ODT in the background using a timer with live status updates and detailed logs saved in the `Logs` folder.
 
 ---
