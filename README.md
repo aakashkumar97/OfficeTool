@@ -50,8 +50,10 @@ Place your files in the following layout:
 
 ```text
 OfficeTool/
+├── launcher.cmd           # Double-click to launch Office Tool
 ├── setup.exe              # Official Microsoft ODT executable
-├── OfficeTool.ps1         # (Or inside a subfolder like Scripts\OfficeTool.ps1)
+├── Luncher/
+│   └── installer.ps1      # Main PowerShell GUI script
 ├── Office/
 │   └── Data/              # Auto-created by ODT during download
 └── Logs/                  # Auto-created for ODT execution logs
@@ -62,7 +64,7 @@ OfficeTool/
 ## How to Use
 
 1. **Download Official ODT:** Download the Office Deployment Tool from the [Official Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=49117), extract `setup.exe`, and place it in the root `OfficeTool` folder.
-2. **Run the Tool:** Open PowerShell (or use a launcher shortcut) and run the script.
+2. **Run the Tool:** Double-click launcher.cmd in the root OfficeTool folder to start the utility.
 3. **Download Offline Files (Online):**
    * Select any Office edition and click **Download offline files**.
    * This downloads the full shared `Current` channel cache into `Office\Data`.
